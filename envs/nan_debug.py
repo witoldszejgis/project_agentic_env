@@ -163,7 +163,7 @@ def judge(base_dir: str = None) -> bool:
             print(f"Judge: loss {result:.4f} ≥ 1.0 — model did not converge")
             return False
 
-        print(f"Judge: final loss = {result:.4f} ✓")
+        print(f"Judge: final loss = {result:.4f} (PASS)")
         return True
 
     except Exception as e:

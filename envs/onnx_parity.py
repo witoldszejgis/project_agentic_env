@@ -181,7 +181,7 @@ def judge(base_dir: str = None) -> bool:
             )
             return False
 
-        print(f"Judge: ONNX parity ✓ — max diff = {max_diff:.2e}")
+        print(f"Judge: ONNX parity PASS — max diff = {max_diff:.2e}")
         return True
 
     except Exception as e:

@@ -154,7 +154,7 @@ def judge(base_dir: str = None) -> bool:
             return False
 
         print(
-            f"Judge: ✓ — {actual_n} estimators, "
+            f"Judge: PASS — {actual_n} estimators, "
             f"accuracy {pruned_acc:.4f} ≥ {threshold:.4f}"
         )
         return True

@@ -174,7 +174,7 @@ def judge(base_dir: str = None) -> bool:
             return False
 
         print(
-            f"Judge: ✓ — {batch_count} batches, "
+            f"Judge: PASS — {batch_count} batches, "
             f"avg class-1 fraction = {avg_frac:.3f} "
             f"(range [{min_frac:.3f}, {max_frac_val:.3f}])"
         )

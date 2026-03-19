@@ -228,7 +228,7 @@ def judge(base_dir: str = None) -> bool:
                     return False
 
         print(
-            f"Judge: LoRALinear ✓ — "
+            f"Judge: LoRALinear PASS — "
             f"trainable={trainable_params}, total={total_params}, "
             f"output_shape={tuple(out.shape)}"
         )

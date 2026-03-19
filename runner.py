@@ -113,7 +113,7 @@ def run_env(
         print(f"\nJudge raised an exception: {e}", file=sys.stderr)
         result = False
 
-    verdict = "PASS ✓" if result else "FAIL ✗"
+    verdict = "PASS" if result else "FAIL"
     print(f"\nResult: {verdict}\n")
     return result
 
